@@ -11,14 +11,13 @@ class Solution {
 
         ListNode prev = dummy;
 
-        // Left position se ek node pehle tak jao
+    
         for (int i = 1; i < left; i++) {
             prev = prev.next;
         }
 
         ListNode curr = prev.next;
 
-        // Nodes ko front par move karo
         for (int i = 0; i < right - left; i++) {
 
             ListNode next = curr.next;
